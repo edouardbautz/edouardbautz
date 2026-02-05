@@ -40,11 +40,3 @@
 <p>
   <img src="https://skillicons.dev/icons?i=linux,windows,bash&perline=8" />
 </p>
-
-## 📊 Stats GitHub
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=meteorelevrai&show_icons=true&theme=transparent" alt="stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meteorelevrai&layout=compact&theme=transparent" alt="top langs" />
-</p>
