@@ -10,7 +10,7 @@
 
 ## 🌱 À propos
 - 🇫🇷 Basé en France
-- 📚 Apprentissage en cours : **C** et **JavaScript**
+- 📚 Apprentissage en cours : **C** et **TypeScript**
 - 🛠️ Intérêt pour le **pentesting** et les **intelligences artificielles**
 
 ## 🛠️ Compétences
