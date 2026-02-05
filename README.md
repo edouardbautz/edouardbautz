@@ -12,7 +12,6 @@
 - 🇫🇷 Basé en France
 - 📚 Apprentissage en cours : **C** et **JavaScript**
 - 🛠️ Intérêt pour le **pentesting** et les **intelligences artificielles**
-- 🎯 Objectif : améliorer continuellement mes compétences
 
 ## 🛠️ Compétences
 
