@@ -1,10 +1,10 @@
-<h1 align="center">Salut 👋, je suis Météore</h1>
+<h1 align="center">Salut 👋, je suis Edouard</h1>
 <p align="center">
   🎓 Étudiant à <b>42 Nice</b>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=meteorelevrai&label=%20%20🚀%20Vues%20du%20profil%20%20&color=048B9A&style=for-the-badge" alt="meteorelevrai" />
+  <img src="https://komarev.com/ghpvc/?username=edouardbautz&label=%20%20🚀%20Vues%20du%20profil%20%20&color=048B9A&style=for-the-badge" alt="edouardbautz" />
 </p>
 
 
