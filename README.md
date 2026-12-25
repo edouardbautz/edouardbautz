@@ -17,6 +17,12 @@
   <img src="assets/fly-in.svg" width="808" alt="Fly-in : simulateur de navigation multi-drones, Dijkstra multi-chemins et gestion des capacités. Python.">
 </p>
 
+### Derniers changements
+
+<p align="center">
+  <img src="assets/activity.svg" width="808" alt="Les trois derniers changements publiés sur mes dépôts publics">
+</p>
+
 ### Compétences
 
 <p align="center">

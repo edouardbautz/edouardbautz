@@ -20,9 +20,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit
+        if: always()
         run: |
-          git diff --quiet -- assets/hero.svg && exit 0
+          git add assets
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: mise à jour de l'activité" -- assets/hero.svg
+          git commit -m "chore: mise à jour de l'activité"
           git push
